@@ -1,7 +1,7 @@
-# dsh-pet 🐾
+# 哥伦比娅桌宠 · Windows 独立版
 
-一只住在 DeepSeek Harness 里的桌面宠物，一百余个透明动画，可多开、能上桌面。
+这里是独立版的程序源码。完整 [Windows 三只版和安卓 APP](https://github.com/Jessicaisleep/columbina-pet/releases/latest) 在 Releases 下载。Windows 包含蓝毛小女仆、哥伦比娅和纳西妲，请完整解压后双击 `Start-Pet.vbs`。
 
-安装与完整文档：**<https://github.com/PC2005-cloud/dsh-pet>**
+[安装和配对说明](https://github.com/Jessicaisleep/columbina-pet#readme) · [DSH 两只插件版](https://github.com/Jessicaisleep/dsh-genshin-pet)
 
-许可：代码 MIT；素材禁止商用；二创在公开渠道须署名（同上链接）。
+项目基于 [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 开发。代码按 MIT 许可发布，角色形象与素材遵循各自许可。
