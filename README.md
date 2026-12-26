@@ -9,7 +9,7 @@
 | <img src="dsh-pet/assets/preview/daiji-huxi-xiuxian.gif" width="192" alt="蓝毛小女仆待机"> | <img src="https://raw.githubusercontent.com/Jessicaisleep/dsh-genshin-pet/main/assets/preview/columbina/daiji-huxi.gif" width="192" alt="哥伦比娅待机"> | <img src="https://raw.githubusercontent.com/Jessicaisleep/dsh-genshin-pet/main/assets/preview/nahida/daiji-huxi.gif" width="192" alt="纳西妲待机"> |
 | 106 段动画 | 22 段动画 | 22 段动画 |
 
-想让桌宠跟着 DSH 的工作状态一起动？[DSH 插件版](https://github.com/Jessicaisleep/dsh-genshin-pet) 提供哥伦比娅和纳西妲两只角色。
+想在 DeepSeek Harness 里养桌宠？[DSH 插件版](https://github.com/Jessicaisleep/dsh-genshin-pet) 提供哥伦比娅和纳西妲两只角色。
 
 ## 在电脑上启动
 
